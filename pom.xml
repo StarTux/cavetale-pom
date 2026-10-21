@@ -67,7 +67,7 @@
       <dependency>
 	<groupId>io.papermc.paper</groupId>
 	<artifactId>paper-api</artifactId>
-	<version>26.2.build.60-beta</version>
+	<version>26.3.build.209-stable</version>
       </dependency>
 
       <!-- JUnit Testing -->
