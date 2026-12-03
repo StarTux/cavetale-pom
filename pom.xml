@@ -62,6 +62,12 @@
       <url>https://repo.papermc.io/repository/maven-public/</url>
     </repository>
 
+    <!-- Cavetale Repository -->
+    <repository>
+      <id>cavetale</id>
+      <url>https://maven.cavetale.com/</url>
+    </repository>
+
   </repositories>
 
   <dependencyManagement>
